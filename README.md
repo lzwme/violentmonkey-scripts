@@ -5,17 +5,13 @@
 
 ## 脚本安装方法
 
-首先，你应确保浏览器已安装油猴扩展 [violentmonkey](https://violentmonkey.github.io/get-it/)。
-
-然后在浏览器地址栏输入对应脚本的访问地址，应当会被油猴插件检测到并跳转到安装确认界面（若未检测到，可手动复制其内容，在油猴插件中新建脚本并填入）
-
-```txt
-https://mirror.ghproxy.com/https://raw.githubusercontent.com/lzwme/vm-gh-proxy-cn/main/gh-proxy.user.js
-```
+1. 首先确保浏览器已安装油猴扩展 [violentmonkey](https://violentmonkey.github.io/get-it/)
+2. 然后在浏览器地址栏输入对应脚本的访问地址，应当会被油猴插件检测到并跳转至安装确认界面（若未检测到，也可手动复制脚本内容，在油猴插件中新建脚本并填入）
 
 ## 本仓库脚本列表
 
-- [./scripts/mp-weixin.to-markdown.user.js]() [点击安装](https://gh-proxy.org/github.com/lzwme/violentmonkey-scripts/blob/main/scripts/mp-weixin.to-markdown.user.js)
+- [微信公众号文章转 Markdown 工具](./scripts/mp-weixin.to-markdown.user.js) [点击安装](https://gh-proxy.org/github.com/lzwme/violentmonkey-scripts/blob/main/scripts/mp-weixin.to-markdown.user.js)
+- [Cookie / LocalStorage 查看器](./scripts/cookie-storage-inspector.user.js) [点击安装](https://gh-proxy.org/github.com/lzwme/violentmonkey-scripts/blob/main/scripts/cookie-storage-inspector.user.js) · Cookie（含 HttpOnly）/ LocalStorage 查看、编辑、删除，JSON 格式化
 
 ## 外部链接脚本
 
